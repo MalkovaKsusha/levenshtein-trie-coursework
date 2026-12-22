@@ -1,0 +1,4 @@
+dictionary_size,visited_edges,brute_median_ms,trie_median_ms,speedup
+100,227,0.873,0.329,2.65
+500,931,4.896,1.35,3.63
+1000,1580,8.89,2.325,3.82
